@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
-version: 3.31.7 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2025.07.25/cmake-3.31.7-openbsd-7.5-amd64.release.tar.xz 
-bin-sha: 17cca3bc56101f456448352ef43d5a44ed39e1bb7c36f6276dd42d488a28f9a0
+version: 3.31.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/cmake-3.31.12-openbsd-7.5-amd64.release.tar.xz
+bin-sha: cf65b8b41063318ec01ca3e03d57afa4ef5db00c45ddfd4699af47de18952a39

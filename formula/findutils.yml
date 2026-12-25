@@ -1,5 +1,5 @@
-summary: Collection of GNU find, xargs, and locate
+summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
-version: 4.9.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2025.07.25/findutils-4.9.0-openbsd-7.5-amd64.release.tar.xz 
-bin-sha: bd711231d791968e2280615252b79cd13aa840017b56b9390b689e40bff7a693
+version: 4.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/findutils-4.11.0-openbsd-7.5-amd64.release.tar.xz
+bin-sha: df0403c6244aeaddab1bd73acb7f8effc25c4917ef2fa47230c4a61ed1de7702

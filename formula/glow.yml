@@ -1,5 +1,5 @@
-summary: Render markdown on the CLI
+summary: A terminal based markdown reader
 webpage: https://github.com/charmbracelet/glow
-version: 2.1.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2025.07.25/glow-2.1.1-openbsd-7.5-amd64.release.tar.xz 
-bin-sha: 81e8861961e49d432552a2e3936b13988a28f71d832aff85cbc1f234110ebdd5
+version: 3.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/glow-3.1.0-openbsd-7.5-amd64.release.tar.xz
+bin-sha: a28df7b32b237dbe7119b0fd7b61280a2eddf678658a9046f2e79458dc075bde

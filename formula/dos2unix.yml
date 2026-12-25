@@ -1,5 +1,5 @@
 summary: Convert text between DOS, UNIX, and Mac formats
-webpage: https://waterlan.home.xs4all.nl/dos2unix.html
-version: 7.5.2 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2025.07.25/dos2unix-7.5.2-openbsd-7.5-amd64.release.tar.xz 
-bin-sha: 3eae9e1eb2d3920997cebbded0c1d893443522273c750691f3b2671c4873fe72
+webpage: https://waterlander.net/dos2unix/
+version: 7.5.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/dos2unix-7.5.8-openbsd-7.5-amd64.release.tar.xz
+bin-sha: a4fdd2acb1b510de29200475fcb3c345017329c6363019470c0d2d9a7d52e9a0
