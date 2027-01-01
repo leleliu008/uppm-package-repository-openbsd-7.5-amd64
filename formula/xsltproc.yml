@@ -1,5 +1,5 @@
 summary: A command line tool for applying XSLT stylesheets to XML documents
 webpage: https://gitlab.gnome.org/GNOME/libxslt
 version: 1.1.45
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/xsltproc-1.1.45-openbsd-7.5-amd64.release.tar.xz
-bin-sha: 6c41126579ee86f50b0f9122d5629c182e8779545a608e3159f674027bcbcd34
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/xsltproc-1.1.45-openbsd-7.5-amd64.release.tar.xz
+bin-sha: 067b272a8e83b156979d5f122fbc670deb2d9810ed10ac90fba1987531a74ace

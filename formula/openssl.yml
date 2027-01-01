@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS Toolkit
 webpage: https://openssl-library.org/
-version: 3.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/openssl-3.6.2-openbsd-7.5-amd64.release.tar.xz
-bin-sha: d1eb519a060ddfe4b2fcdc5c402b181764038f5e98664d260fb6f1ab0e72d6a4
+version: 4.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/openssl-4.1.1-openbsd-7.5-amd64.release.tar.xz
+bin-sha: 7bd4c35f503e62ca9070a360dfbfd561750a1cce8d7327e6b1b4ae5479b2ac7f

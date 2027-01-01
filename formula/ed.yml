@@ -1,5 +1,5 @@
 summary: Classic UNIX line editor
 webpage: https://www.gnu.org/software/ed
 version: 1.22.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/ed-1.22.6-openbsd-7.5-amd64.release.tar.xz
-bin-sha: b9ce1d40e9435cba93a64ff058f7281f51d99125e3f4194df09ff181c9cf976d
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/ed-1.22.6-openbsd-7.5-amd64.release.tar.xz
+bin-sha: bbbd6b28fc4feffff59193db9943e678518fa260445b8a349149e9584df49616

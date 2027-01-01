@@ -1,5 +1,5 @@
 summary: A command-line tool to help you insert the correct compiler options when compiling objects and/or linking libraries
 webpage: https://freedesktop.org/wiki/Software/pkg-config
 version: 0.29.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/pkg-config-0.29.2-openbsd-7.5-amd64.release.tar.xz
-bin-sha: fb154aae7d245248f055c0a831c72c4e0d06be825c093e09510aff6752efd7c4
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/pkg-config-0.29.2-openbsd-7.5-amd64.release.tar.xz
+bin-sha: d5b49a8bb3416016de969bd5fbf6785438304fb0bdbb1229cf54de5e331180fb

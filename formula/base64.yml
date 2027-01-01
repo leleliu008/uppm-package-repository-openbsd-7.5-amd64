@@ -1,5 +1,5 @@
 summary: base64 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/base64-2026.12.25-openbsd-7.5-amd64.release.tar.xz
-bin-sha: afda2c1bb351eaf2f39dc0e5d3dd888cb6ec67a71c7dfca6abb97c83416c5aad
+version: 2027.01.01
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/base64-2027.01.01-openbsd-7.5-amd64.release.tar.xz
+bin-sha: d14d8d3c18e14bace281977a49f3d5cd3c4893031660ef363ff5c4038f2587a9

@@ -1,5 +1,5 @@
 summary: Compression and file packaging/archive utility
 webpage: https://infozip.sourceforge.io/Zip.html
 version: 3.0.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2026.12.25/zip-3.0.13-openbsd-7.5-amd64.release.tar.xz
-bin-sha: 14bdc336611ebcf1c325d6de7b841ae281a18e56a6003ab9d5a6fcfdd4adfe23
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.5-amd64/releases/download/2027.01.01/zip-3.0.13-openbsd-7.5-amd64.release.tar.xz
+bin-sha: 7e53fdf4d0727230e21400980d33814a2ae77ae0f2c2066a848fe4cc87e1f873
